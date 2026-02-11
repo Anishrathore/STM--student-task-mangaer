@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Main container -->
+    <div class="container">
+      <!-- Header -->
+      <header class="header">
+        <h1>📚 Student Task Manager</h1>
+        <p class="subtitle">Keep track of your assignments and deadlines</p>
+      </header>
+
+      <!-- Input section for adding new tasks -->
+      <section class="input-section">
+        <div class="form-group">
+          <label for="task-input">Task Title</label>
+          <input
+            type="text"
+            id="task-input"
+            placeholder="Enter task title..."
+            maxlength="100"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="deadline-input">Deadline</label>
+          <input type="date" id="deadline-input" />
+        </div>
+
+        <button id="add-btn" class="btn btn-primary">Add Task</button>
+      </section>
+
+      <!-- Task list section -->
+      <section class="task-section">
+        <h2>Your Tasks</h2>
+
+        <!-- Empty state message -->
+        <div id="empty-state" class="empty-state">
+          <p>No tasks yet. Add one to get started! 🎯</p>
+        </div>
+
+        <!-- Task list container -->
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+
+      <!-- Loading indicator -->
+      <div id="loading" class="loading hidden">
+        <p>Loading tasks...</p>
+      </div>
+
+      <!-- Error message display -->
+      <div id="error-message" class="error-message hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
